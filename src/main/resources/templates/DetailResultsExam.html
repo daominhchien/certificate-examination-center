@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration List</title>
+    <link rel="stylesheet" href="/css/index.css" />
+    <!--    <link rel="stylesheet" href="/css/style.css" />-->
+    <link rel="stylesheet" href="/css/detailResults.css" />
+    <link rel="stylesheet" href="/css/resultExam.css" />
+  </head>
+
+  <body>
+    <!-- Top blue contact bar -->
+    <div class="topbar-blue">
+      <div class="left">
+        <i class="fas fa-phone"></i> 036 272 8710
+        <span class="separator">|</span>
+        <i class="fas fa-envelope"></i> 22120036@student.edu.vn
+      </div>
+      <div class="right">
+        <i class="fas fa-clock"></i> <span id="clock">Đang tải...</span>
+      </div>
+    </div>
+    <!-- White sub-header bar -->
+    <header class="topbar">
+      <div class="logo-info">
+        <a href="/home" class="logo-link">
+          <img src="/images/logo.png" alt="ACCI logo" class="logo" />
+        </a>
+      </div>
+      <div class="staff-info">
+        <span>Nhân viên tiếp nhận: <strong>Đạo Minh Chiến</strong></span>
+        <a href="#" class="logout"><strong>Đăng xuất</strong></a>
+      </div>
+    </header>
+
+    <div class="banner">
+      <img src="/image/banner.png" alt="Banner" class="banner-image" />
+    </div>
+
+    <nav class="navbar">
+      <a href="/list-registration-forms">Danh sách phiếu đăng ký</a>
+      <a href="/schedule">Tạo lịch thi</a>
+      <a href="/invoice">Lập hóa đơn</a>
+      <a href="/results" class="active">Tra cứu kết quả thi</a>
+    </nav>
+
+    <main class="content">
+      <section class="candidate-details" style="display: none">
+        <h2>Thông tin thí sinh</h2>
+        <form id="candidate-form" class="candidate-form">
+          <div class="form-group">
+            <label for="fullName">Họ tên</label>
+            <input type="text" id="fullName" readonly />
+          </div>
+
+          <div class="form-group">
+            <label for="candidateId">ID</label>
+            <input type="text" id="candidateId" readonly />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="text" id="email" readonly />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">SDT</label>
+            <input type="text" id="phone" readonly />
+          </div>
+
+          <div class="form-group">
+            <label for="certificateName">Tên chứng chỉ</label>
+            <input type="text" id="certificateName" readonly />
+          </div>
+
+          <div class="form-group">
+            <label for="examDate">Ngày thi</label>
+            <input type="date" id="examDate" readonly />
+          </div>
+
+          <div class="form-group">
+            <label for="score">Điểm</label>
+            <input type="text" id="score" readonly />
+          </div>
+
+          <div class="form-group">
+            <label for="resultDetails">Chi tiết kết quả</label>
+            <input  type="text" id="resultDetails" readonly></input>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <label for="received">Đã nhận bằng</label>
+            <div class="checkbox-wrapper">
+              <input type="checkbox" id="received" />
+            </div>
+          </div>
+
+          <button type="button" id="update-btn" class="btn">Cập nhật</button>
+        </form>
+      </section>
+    </main>
+  </body>
+  <script src="/js/script.js"></script>
+  <script src="/js/detailResults.js"></script>
+  <script src="/js/headerAllPage.js"></script>
+</html>
